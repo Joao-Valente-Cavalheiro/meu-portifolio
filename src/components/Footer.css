@@ -1,0 +1,19 @@
+.rodape {
+  background-color: #1a1a1a;
+  color: #a0a0a0; /* Um cinza claro para não brigar com o texto principal */
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin-top: 50px; /* Cria um bom espaço abaixo dos seus cartões de projetos */
+  font-size: 0.9rem;
+}
+
+.rodape-conteudo p {
+  margin: 5px 0; /* Remove as margens padrões do parágrafo e adiciona um espaçamento curto */
+}
+
+.rodape-frase {
+  font-style: italic; /* Deixa a sua frase em itálico */
+  color: #666666; /* Um cinza um pouco mais escuro para dar um charme de rodapé */
+  font-size: 0.85rem;
+}

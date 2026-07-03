@@ -1,0 +1,120 @@
+.cabecalho {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 60px 40px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+/* CAIXA PAI: Cria o layout lado a lado */
+.cabecalho-layout {
+  display: flex;
+  align-items: center;       /* Centraliza verticalmente o texto com a foto */
+  justify-content: space-between; /* Empurra o texto para um canto e a foto para o outro */
+  gap: 40px;                 /* Espaço entre as duas colunas */
+  max-width: 900px;
+  margin: 0 auto;            /* Centraliza o conteúdo interno do header */
+}
+
+/* COLUNA ESQUERDA (Texto) */
+.cabecalho-texto {
+  flex: 1;
+  text-align: left; /* Garante que os textos fiquem alinhados à esquerda */
+}
+
+.cabecalho-nome {
+  font-size: 2.8rem;
+  margin: 0 0 10px 0;
+  letter-spacing: -1px;
+}
+
+.cabecalho-cargo {
+  color: #a0a0a0;
+  font-size: 1.2rem;
+  margin: 0 0 25px 0;
+}
+
+/* Alinhamento dos links agora à esquerda */
+.cabecalho-links {
+  display: flex;
+  justify-content: flex-start; /* Alinha os botões na esquerda */
+  gap: 15px;
+}
+
+.cabecalho-links a {
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #333333;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.cabecalho-links a:hover {
+  background-color: #0070f3;
+}
+
+/* Ajuste da Seta Animada */
+.container-seta {
+  margin-top: 40px;
+  display: flex;
+  justify-content: flex-start; /* Seta alinhada na esquerda abaixo do texto */
+}
+
+.seta-animada {
+  width: 24px;
+  height: 24px;
+  color: #a0a0a0;
+  animation: pular 1s infinite;
+}
+
+/* COLUNA DIREITA (Foto de Perfil) */
+.cabecalho-foto-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cabecalho-foto {
+  width: 180px;              /* Tamanho da foto */
+  height: 180px;
+  border-radius: 50%;        /* Transforma o quadrado em um círculo perfeito */
+  object-fit: cover;         /* Evita que a imagem fique esticada ou distorcida */
+  border: 3px solid #333333; /* Uma borda sutil cinza ao redor da foto */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra elegante */
+}
+
+/* Animação do pulo da seta */
+@keyframes pular {
+  0%, 100% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+/* RESPONSIVIDADE: Se abrir no celular, o layout volta a ficar um embaixo do outro */
+@media (max-width: 768px) {
+  .cabecalho-layout {
+    flex-direction: column-reverse; /* Inverte a ordem para a foto ficar no topo no celular */
+    text-align: center;
+    gap: 20px;
+  }
+
+  .cabecalho-texto {
+    text-align: center;
+  }
+
+  .cabecalho-links {
+    justify-content: center;
+  }
+
+  .container-seta {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,71 @@
+.portfolio-container{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.subtitulo {
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.vitrine-projetos {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.card-projeto {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 450px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.card-projeto:hover {
+  transform: translateY(-5px);
+}
+
+.logos-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.logo-projeto {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.descricao-projeto {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.card-projeto .botao-github {
+  margin-top: auto; /* Empurra o botão para o extremo inferior do card */
+  display: inline-block;
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: bold;
+  padding-top: 10px;
+}
+
+.botao-github:hover {
+  transform: translateY(-3px);
+}
+
